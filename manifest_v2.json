@@ -51,6 +51,16 @@
       "version": "1.0.1",
       "file_name": "downloads/xmws5.bin",
       "versionCode": 65537
+    },
+    "xmb10nfc": {
+      "version": "1.0.13",
+      "file_name": "downloads/xmb10nfc.bin",
+      "versionCode": 65549
+    },
+    "xmb11nfc": {
+      "version": "1.0.13",
+      "file_name": "downloads/xmb11nfc.bin",
+      "versionCode": 65549
     }
   },
   "ext": {
